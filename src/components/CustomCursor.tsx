@@ -56,7 +56,7 @@ export default function CustomCursor() {
     <motion.div
       aria-hidden
       className="pointer-events-none fixed left-0 top-0 z-[200] flex items-center justify-center rounded-full"
-      style={{ x, y, translateX: '-50%', translateY: '-50%' }}
+      style={{ x, y, translateX: '0%', translateY: '0%' }}
       animate={{
         width: size,
         height: size,
