@@ -16,7 +16,7 @@ export const profile = {
   role: 'Full-Stack Developer',
   tagline: ['Full-Stack Developer', 'AI / ML', 'Java'],
   intro:
-    'A B.Tech Artificial Intelligence & Machine Learning student (CGPA 9.10) and full-stack developer building AI-powered platforms, HND In Information Technology payment systems and multi-tenant SaaS with Java, Python, React, Node.js and Docker.',
+    'An Information Technology student (GPA 4.3) and Full-Stack Developer from Sri Lanka, building practical software solutions, student management systems, and IoT-based applications. Skilled in Python, JavaScript, Java, React, Node.js, Flutter, PHP, MySQL, and Firebase, with a passion for web development, AI/ML, and technology entrepreneurship. Director at QELVORANT Global.',
   location: 'Batticaloa,Eravur,Srilanka',
   email: 'amjathakm99@gmail.com',
   links: {
