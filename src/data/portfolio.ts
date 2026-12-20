@@ -245,10 +245,11 @@ export const skillCategories: SkillCategory[] = [
   {
     id: 'languages',
     title: 'Languages',
-    subtitle: 'Java is the primary language',
+    subtitle: 'Python is the primary language',
     skills: [
-      { name: 'Java', mono: 'Jv', note: 'Primary' },
-      { name: 'Python', mono: 'Py' },
+      { name: 'Python', mono: 'Py', note: 'Primary' },
+      { name: 'JavaScript', mono: 'Js', note: 'Secondary' },
+      { name: 'Java', mono: 'Jv' },
       { name: 'C', mono: 'C' },
       { name: 'C++', mono: 'C+' },
     ],
@@ -508,7 +509,7 @@ export const seasons: Season[] = [
 export type TopPick = { label: string; title: string; detail: string; palette: Palette };
 
 export const topPicks: TopPick[] = [
-  { label: 'Primary language', title: 'Java', detail: 'Listed as primary on the resume • Oracle certified', palette: amber },
+  { label: 'Primary language', title: 'Python', detail: 'Listed as primary • Cisco certified', palette: amber },
   { label: 'The AI Original', title: 'PolicyGuard AI', detail: '500+ documents • 92% accuracy', palette: crimson },
   { label: 'Biggest stage', title: 'Flipkart GRiD 7.0', detail: 'Semi-Finalist', palette: ocean },
   { label: 'National selection', title: 'AlgoUniversity', detail: 'Tech Fellow', palette: violet },
@@ -532,9 +533,9 @@ export const introSlides: IntroSlide[] = [
   },
   {
     kicker: 'Skills',
-    title: 'Java first.',
-    lines: ['Python, C, C++ · React, Node.js, Express.js', 'PostgreSQL, MongoDB, MySQL · Docker, REST, JWT'],
-    chips: ['Java', 'Python', 'React', 'Node.js', 'Docker', 'PostgreSQL'],
+    title: 'Python first.',
+    lines: ['JavaScript, Java, C, C++ · React, Node.js, Express.js', 'PostgreSQL, MongoDB, MySQL · Docker, REST, JWT'],
+    chips: ['Python', 'JavaScript', 'React', 'Node.js', 'Docker', 'PostgreSQL'],
   },
   {
     kicker: 'Training',
