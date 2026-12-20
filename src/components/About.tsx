@@ -4,9 +4,9 @@ import { EASE, SectionHeading, Tilt } from './fx';
 
 export default function About() {
   const facts = [
-    { k: 'Now', v: 'B.Tech, AI & ML', s: `${education[0].school} · ${education[0].score}` },
+    { k: 'Now', v: 'HDIT · Information Technology', s: `${education[0].school} · ${education[0].score}` },
     { k: 'Training', v: `${experience[0].role}, ${experience[0].company}`, s: experience[0].period },
-    { k: 'Primary language', v: 'Python', s: 'with JavaScript, C, C++' },
+    { k: 'Primary language', v: 'Python', s: 'with JavaScript, Java, Go' },
     { k: 'Based in', v: profile.location, s: 'Srilanka' },
   ];
 
